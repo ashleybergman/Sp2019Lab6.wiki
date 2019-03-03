@@ -2,7 +2,7 @@
 # By: Ashley Bergman, Spencer Givan, and Olivia Lohre
 
 # Summary
-
+In this lab we used an H-Bridge to operate the motors with the Arduino. The H-Bridge allows us to do several things
 # Materials
 
 # Assembly Procedure
@@ -14,7 +14,7 @@ Part 1: 20/20 Vision
 
 ![20 20 vision](https://user-images.githubusercontent.com/46691767/53702806-00ac4c00-3dd9-11e9-955a-5eabe0b46914.jpg)
 
-Part 2: 
+Part 2: Move It, Move It
 
 start stop:
 
