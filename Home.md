@@ -2,7 +2,8 @@
 # By: Ashley Bergman, Spencer Givan, and Olivia Lohre
 
 # Summary
-In this lab we used an H-Bridge to operate the motors with the Arduino. The H-Bridge allows us to do several things
+In this lab we used an H-Bridge to operate the motors with the Arduino. The H-Bridge allows us to do several things including interfacing the motor, controlling the direction of motor rotation, enabling the power to add speed control to the motor, and allowing us to do the equivalent of swapping over the motor terminals to reverse the direction of the motor.  Each pin on the board has a different function. There are basically three types of pins: power, input, and output.
+
 # Materials
 
 # Assembly Procedure
