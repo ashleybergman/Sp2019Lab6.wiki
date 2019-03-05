@@ -20,18 +20,19 @@ The only assembly required for this lab was completed prior to the experiment in
 
 # Test Equipment
 * Arduino
+* Digital Multi Meter
 
 # Test Procedure
 Part 1: 20/20 Vision
+1. With the line sensors over the black table surface (ambient light) use the multi-meter to measure and record the voltage signal produced by the sensor with ambient light, flashlight, and covered.
+2. With the robot on the ground, use the multimeter to measure and record the voltage signal produced by the line sensors over the black electrical tape and the white tiles for each sensor. 
+3. Create a program that will read these sensors and display both of the values in separate columns on the serial monitor. 
+4. Modify the program so that it displaces an "X" before the sensor value if the sensor is over tape and an "O" if it is no over tape. 
 
 ![20 20 vision](https://user-images.githubusercontent.com/46691767/53702806-00ac4c00-3dd9-11e9-955a-5eabe0b46914.jpg)
 
 Part 2: Move It, Move It
-
-start stop:
-
-![start stop](https://user-images.githubusercontent.com/46691767/53702811-09048700-3dd9-11e9-9978-5455db92c4a3.jpg)
-
+1. Using the Arduino, write code to control both robot motors, moving the bot forward at 3 different speeds (slow, medium, fast). 
 
 Slow, medium and fast speeds:
 
@@ -40,6 +41,11 @@ Slow, medium and fast speeds:
 ![medium](https://user-images.githubusercontent.com/46691767/53702818-20437480-3dd9-11e9-93b5-aa2dac53a30f.jpg)
 
 ![fast](https://user-images.githubusercontent.com/46691767/53702816-191c6680-3dd9-11e9-80bc-59460b6328ed.jpg)
+
+start stop:
+
+![start stop](https://user-images.githubusercontent.com/46691767/53702811-09048700-3dd9-11e9-9978-5455db92c4a3.jpg)
+
 
 Drive in a square:
 
