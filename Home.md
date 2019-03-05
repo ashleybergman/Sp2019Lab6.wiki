@@ -12,6 +12,8 @@ In this lab we also learned how to control each of the channels. When the output
 ![screen shot 2019-03-04 at 7 42 21 pm](https://user-images.githubusercontent.com/46691767/53772774-b0ef8280-3eb5-11e9-81ee-cf3187ecd4e6.jpg)
 
 # Materials
+* Robot (chassis with included motors, wheels, and Arduino Pro Mini)
+* Laptop with Arduino program
 
 # Assembly Procedure
 
