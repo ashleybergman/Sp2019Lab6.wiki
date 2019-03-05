@@ -38,6 +38,8 @@ Slow, medium and fast speeds respectively:
 
 ![slow](https://user-images.githubusercontent.com/46691767/53702823-2b96a000-3dd9-11e9-8b56-7e256d95cdaf.jpg)
 
+The code below represents...
+
 ![medium](https://user-images.githubusercontent.com/46691767/53702818-20437480-3dd9-11e9-93b5-aa2dac53a30f.jpg)
 
 ![fast](https://user-images.githubusercontent.com/46691767/53702816-191c6680-3dd9-11e9-80bc-59460b6328ed.jpg)
