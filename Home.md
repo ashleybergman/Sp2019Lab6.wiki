@@ -63,3 +63,4 @@ Part 1: Question: What is your cutoff value to distinguish between tape and no t
 Using the DMM multimeter and arduino serial monitor, it was found that the cut off voltage between the tape and tile was 4.1V. This cut off voltage was defined where anything less than it meant the robot was driving on the tile and anything greater than it signified the robot was driving over the black tape.
  
 Part 2: Question: What is the minimum output for the robot to move forward?
+The minimum output needed to move the robot was found to be between 70 and 80 PWN.
