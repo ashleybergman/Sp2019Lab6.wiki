@@ -53,3 +53,5 @@ Drive in a square:
 # Results 
 
 # Discussion
+
+Question: What is your cutoff value to distinguish between tape and no tape?
