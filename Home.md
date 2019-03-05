@@ -3,6 +3,11 @@
 
 # Summary
 In this lab we used an H-Bridge to operate the motors with the Arduino. The H-Bridge allows us to do several things including interfacing the motor, controlling the direction of motor rotation, enabling the power to add speed control to the motor, and allowing us to do the equivalent of swapping over the motor terminals to reverse the direction of the motor.  Each pin on the board has a different function. There are basically three types of pins: power, input, and output and they are all labeled on the back of the board. 
+A summary of each pin and their functions are shown below: 
+
+![screen shot 2019-03-04 at 6 58 01 pm](https://user-images.githubusercontent.com/46691767/53771478-aed6f500-3eb0-11e9-86a1-3bb50232a898.jpg)
+
+In this lab we also learned how to control each of the channels. When the outputs are set to High/Low the motor will run and when they are set to Low/High the motor will run in the opposite direction. The speed is controlled by the PWM input. 
 
 # Materials
 
