@@ -61,6 +61,8 @@ Start-Stop:
 
 # Results 
 
+As far as our results go, everything worked fairly smooth. After tinkering the code several times for each individual one to get the right amount of speed, time delay, and turning issues, we arrived with successful codes. One note to make is on wheel is faster than the other to make the robot drive straight.
+
 # Discussion
 
 Part 1: Question: What is your cutoff value to distinguish between tape and no tape?
