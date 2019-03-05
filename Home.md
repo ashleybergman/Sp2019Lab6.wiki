@@ -47,12 +47,13 @@ Drive in a square:
 2) Within each step of the loop, make sure to add in a delay that will allow the robot to turn in the right amount of time and create even trips when it is driving straight. This task is found by trial and error.
 
 ![square](https://user-images.githubusercontent.com/46691767/53702813-102b9500-3dd9-11e9-9fde-a49f89c3827c.jpg)
-# Results 
 
 start stop:
 1. Write code to make the robot drive straight for 5 feet and then stop when it drives over a piece of electrical tape.
 
 ![start stop](https://user-images.githubusercontent.com/46691767/53702811-09048700-3dd9-11e9-9978-5455db92c4a3.jpg)
+
+# Results 
 
 # Discussion
 
