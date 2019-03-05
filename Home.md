@@ -34,7 +34,7 @@ Part 1: 20/20 Vision
 Part 2: Move It, Move It
 1. Using the Arduino, write code to control both robot motors, moving the bot forward at 3 different speeds (slow, medium, fast). 
 
-Slow, medium and fast speeds:
+Slow, medium and fast speeds respectively:
 
 ![slow](https://user-images.githubusercontent.com/46691767/53702823-2b96a000-3dd9-11e9-8b56-7e256d95cdaf.jpg)
 
