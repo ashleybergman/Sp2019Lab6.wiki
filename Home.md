@@ -16,8 +16,10 @@ In this lab we also learned how to control each of the channels. When the output
 * Laptop with Arduino program
 
 # Assembly Procedure
+The only assembly required for this lab was completed prior to the experiment in Lab 2: Soldering where the robot was built.
 
 # Test Equipment
+* Arduino
 
 # Test Procedure
 Part 1: 20/20 Vision
