@@ -48,6 +48,8 @@ start stop:
 
 
 Drive in a square:
+1) Using arduino, write a code to drive the robot forward for an allotted amount of time, make a 90° turn and repeat in order for it to drive in a complete square. This is easiest to do by creating a loop function with the first two tasks in order for the robot to continuously loop as long as it is run.
+2) Within each step of the loop, make sure to add in a delay that will allow the robot to turn in the right amount of time and create even trips when it is driving straight. This task is found by trial and error.
 
 ![square](https://user-images.githubusercontent.com/46691767/53702813-102b9500-3dd9-11e9-9fde-a49f89c3827c.jpg)
 # Results 
@@ -55,5 +57,6 @@ Drive in a square:
 # Discussion
 
 Part 1: Question: What is your cutoff value to distinguish between tape and no tape?
-
+Using the DMM multimeter and arduino serial monitor, it was found that the cut off voltage between the tape and tile was 4.1V. This cut off voltage was defined where anything less than it meant the robot was driving on the tile and anything greater than it signified the robot was driving over the black tape.
+ 
 Part 2: Question: What is the minimum output for the robot to move forward?
