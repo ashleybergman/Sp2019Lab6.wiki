@@ -9,6 +9,8 @@ A summary of each pin and their functions are shown below:
 
 In this lab we also learned how to control each of the channels. When the outputs are set to High/Low the motor will run and when they are set to Low/High the motor will run in the opposite direction. The speed is controlled by the PWM input. 
 
+![screen shot 2019-03-04 at 7 42 21 pm](https://user-images.githubusercontent.com/46691767/53772774-b0ef8280-3eb5-11e9-81ee-cf3187ecd4e6.jpg)
+
 # Materials
 
 # Assembly Procedure
