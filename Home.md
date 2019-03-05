@@ -54,4 +54,6 @@ Drive in a square:
 
 # Discussion
 
-Question: What is your cutoff value to distinguish between tape and no tape?
+Part 1: Question: What is your cutoff value to distinguish between tape and no tape?
+
+Part 2: Question: What is the minimum output for the robot to move forward?
